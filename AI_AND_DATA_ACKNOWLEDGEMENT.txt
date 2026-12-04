@@ -1,0 +1,7 @@
+Student name: Md Moynul Islam
+Student ID: 26-93961-1
+Project: Set D – Library Book Recommendation Prototype
+
+Dataset acknowledgement: All book records in data/books.csv are synthetic examples created for this coursework. They do not represent actual library holdings or real ratings.
+AI assistance acknowledgement: Generative AI assistance was used to help draft and organize the project code, test cases, report and documentation. The student must inspect, execute, understand, adapt and accurately disclose this assistance in line with the instructor's policy.
+Third-party libraries: Python standard library, Pandas, NumPy, Matplotlib and ReportLab. No external API or private borrowing-history data is used.

@@ -1,0 +1,2 @@
+# Optional extension only: TF-IDF / cosine-similarity comparison
+scikit-learn>=1.3

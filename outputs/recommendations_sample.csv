@@ -1,0 +1,13 @@
+query,book_id,title,author,category,similarity_score,matched_terms,justification
+Book ID B002,B001,Python Programming for Beginners,A. Rahman,Computer Science,0.17647058823529413,"computer, python, science","Shares computer, python, science with query; Jaccard score = 0.176."
+Book ID B002,B003,Introduction to Algorithms,C. Das,Computer Science,0.16666666666666666,"computer, science","Shares computer, science with query; Jaccard score = 0.167."
+Book ID B002,B010,Operating Systems,P. Saha,Computer Science,0.13333333333333333,"computer, science","Shares computer, science with query; Jaccard score = 0.133."
+Book ID B002,B005,Machine Learning Essentials,T. Hasan,Computer Science,0.125,"computer, science","Shares computer, science with query; Jaccard score = 0.125."
+Book ID B002,B009,Cybersecurity Principles,J. Hossain,Computer Science,0.125,"computer, science","Shares computer, science with query; Jaccard score = 0.125."
+Book ID B014,B037,Introduction to Statistics,D. Rahman,Natural Sciences,0.1875,"data, introduction, statistics","Shares data, introduction, statistics with query; Jaccard score = 0.188."
+Book ID B014,B002,Data Science with Python,N. Ahmed,Computer Science,0.125,"data, statistics","Shares data, statistics with query; Jaccard score = 0.125."
+Book ID B014,B011,Principles of Microeconomics,K. Alam,Economics,0.08333333333333333,economics,Shares economics with query; Jaccard score = 0.083.
+Book ID B014,B003,Introduction to Algorithms,C. Das,Computer Science,0.07692307692307693,introduction,Shares introduction with query; Jaccard score = 0.077.
+Book ID B014,B013,Development Economics,M. Haque,Economics,0.07142857142857142,economics,Shares economics with query; Jaccard score = 0.071.
+Keywords: climate environment,B036,Climate Change Science,K. Islam,Natural Sciences,0.2222222222222222,"climate, environment","Shares climate, environment with query; Jaccard score = 0.222."
+Keywords: climate environment,B025,Environmental Sociology,M. Paul,Social Science,0.2222222222222222,"climate, environment","Shares climate, environment with query; Jaccard score = 0.222."

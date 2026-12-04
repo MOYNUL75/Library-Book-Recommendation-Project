@@ -1,0 +1,51 @@
+book_id,title,author,category,keywords,year,rating
+B001,Python Programming for Beginners,A. Rahman,Computer Science,python programming coding beginner variables loops functions,2019,4.5
+B002,Data Science with Python,N. Ahmed,Computer Science,python data science pandas numpy visualization statistics,2022,4.7
+B003,Introduction to Algorithms,C. Das,Computer Science,,2018,4.6
+B004,Database Systems Fundamentals,S. Karim,Computer Science,database sql relational model queries normalization,2020,4.3
+B005,Machine Learning Essentials,T. Hasan,Computer Science,machine learning algorithms regression classification model,2023,4.8
+B006,Computer Networks Explained,M. Islam,Computer Science,network protocols internet routing security communication,2017,4.2
+B007,Artificial Intelligence Concepts,R. Chowdhury,Computer Science,artificial intelligence search reasoning neural networks,2021,4.6
+B008,Web Development Basics,F. Noor,Computer Science,html css javascript web frontend backend,2020,4.1
+B009,Cybersecurity Principles,J. Hossain,Computer Science,cybersecurity encryption privacy threats network security,2024,4.7
+B010,Operating Systems,P. Saha,Computer Science,operating systems processes memory files scheduling,2016,4.0
+B011,Principles of Microeconomics,K. Alam,Economics,,2019,4.4
+B012,Macroeconomics in Practice,L. Begum,Economics,macroeconomics inflation unemployment gdp monetary fiscal policy,2021,4.5
+B013,Development Economics,M. Haque,Economics,development poverty inequality growth institutions,2022,4.6
+B014,Econometrics: An Introduction,S. Roy,Economics,econometrics regression statistics hypothesis testing data,2020,4.7
+B015,International Trade Theory,A. Kabir,Economics,international trade exports imports tariffs globalization,2018,4.1
+B016,Public Finance,D. Akter,Economics,public finance taxation government spending budget,2017,4.2
+B017,Agricultural Economics,H. Uddin,Economics,agriculture rural development farm production markets,2023,4.6
+B018,Behavioral Economics,N. Jahan,Economics,behavioral economics decision making psychology choice,2024,4.4
+B019,Research Methods in Social Science,M. Sen,Social Science,research methods qualitative quantitative sampling survey,2019,4.5
+B020,Introduction to Sociology,T. Das,Social Science,sociology society culture social institutions inequality,2016,4.2
+B021,Political Science Today,R. Amin,Social Science,politics government democracy policy institutions,2021,4.3
+B022,Social Psychology,F. Islam,Social Science,social psychology behavior attitudes groups identity,2020,
+B023,Education and Society,S. Nahar,Social Science,education learning school society policy,2018,4.1
+B024,Population Studies,A. Sultana,Social Science,population migration fertility mortality demography,2022,4.3
+B025,Environmental Sociology,M. Paul,Social Science,environment society climate sustainability communities,2023,4.5
+B026,Academic Writing Skills,J. Ahmed,Language & Literature,academic writing essays grammar citation composition,2019,4.4
+B027,English Grammar in Use,P. Rahman,Language & Literature,english grammar vocabulary sentence writing,2017,4.6
+B028,Modern Short Stories,S. Karim,Language & Literature,fiction short stories literature narrative character,2015,4.2
+B029,Introduction to Linguistics,N. Islam,Language & Literature,linguistics language phonetics syntax semantics,2021,4.5
+B030,World Poetry Anthology,R. Das,Language & Literature,poetry poems literary analysis imagery,2018,4.3
+B031,Shakespeare and Drama,L. Noor,Language & Literature,drama shakespeare theatre tragedy literature,2016,4.4
+B032,Creative Writing Workshop,A. Roy,Language & Literature,creative writing storytelling fiction poetry,2024,4.7
+B033,General Chemistry,T. Hossain,Natural Sciences,,2018,4.2
+B034,Fundamentals of Physics,M. Akter,Natural Sciences,physics mechanics energy motion electricity,2019,4.5
+B035,Biology: Life and Systems,S. Ahmed,Natural Sciences,biology cells genetics evolution organisms,2020,4.6
+B036,Climate Change Science,K. Islam,Natural Sciences,climate change atmosphere carbon emissions environment,2023,4.8
+B037,Introduction to Statistics,D. Rahman,Natural Sciences,statistics probability distributions sampling data analysis,2021,4.6
+B038,Mathematics for Scientists,F. Karim,Natural Sciences,mathematics calculus algebra equations functions,2017,4.3
+B039,Human Anatomy Basics,N. Saha,Health Sciences,anatomy human body organs tissues physiology,2019,4.4
+B040,Public Health Foundations,R. Begum,Health Sciences,public health epidemiology prevention community health,2022,
+B041,Nutrition and Wellness,M. Hasan,Health Sciences,nutrition diet food nutrients wellness health,2020,4.3
+B042,Epidemiology Essentials,A. Chowdhury,Health Sciences,epidemiology disease population risk statistics,2024,4.6
+B043,First Aid and Safety,P. Das,Health Sciences,first aid safety emergency injury response,2016,4.1
+B044,Health Policy and Management,S. Alam,Health Sciences,health policy healthcare management systems planning,2023,4.5
+B045,Project Management Fundamentals,J. Karim,Business & Management,project management planning scheduling risk teams,2018,4.4
+B046,Principles of Marketing,T. Noor,Business & Management,marketing consumer behavior branding promotion,2021,4.3
+B047,Financial Management,M. Roy,Business & Management,finance investment budgeting accounting risk,2022,4.6
+B048,Entrepreneurship and Innovation,F. Ahmed,Business & Management,entrepreneurship startup innovation business opportunity,2024,4.7
+B003,Introduction to Algorithms (Duplicate ID),Someone Else,Computer Science,algorithms duplicate,2025,3.0
+B999, python programming for beginners ,Other Author,Computer Science,python coding basics,2020,4.0
